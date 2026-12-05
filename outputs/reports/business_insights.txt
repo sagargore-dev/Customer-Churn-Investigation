@@ -1,0 +1,31 @@
+CUSTOMER CHURN INVESTIGATION — GENERATED FINDINGS
+
+Overall observed churn rate: 26.54%
+
+Highest-churn segment in each examined category (descriptive association only):
+- Contract: Month-to-month — 42.71% churn rate (3875 customers)
+- TenureGroup: 0–12 months — 47.44% churn rate (2186 customers)
+- InternetService: Fiber optic — 41.89% churn rate (3096 customers)
+- PaymentMethod: Electronic check — 45.29% churn rate (2365 customers)
+- OnlineSecurity: No — 41.77% churn rate (3498 customers)
+- TechSupport: No — 41.64% churn rate (3473 customers)
+- PaperlessBilling: Yes — 33.57% churn rate (4171 customers)
+- Partner: No — 32.96% churn rate (3641 customers)
+- Dependents: No — 31.28% churn rate (4933 customers)
+- SeniorCitizenLabel: Yes — 41.68% churn rate (1142 customers)
+
+Mean numeric values by churn label:
+       tenure  MonthlyCharges  TotalCharges
+Churn                                      
+No      37.57           61.27       2549.91
+Yes     17.98           74.44       1531.80
+
+Interpretation and limitations:
+- These are descriptive associations; they do not prove causation.
+- The sample is a snapshot and does not establish future churn behavior.
+- Validate proposed retention actions with controlled experiments and operational data.
+
+Suggested next steps:
+- Investigate onboarding and first-bill experience for early-tenure customers.
+- Review service quality and support experience in segments with elevated churn.
+- Test transparent retention interventions and measure outcomes before scaling.
