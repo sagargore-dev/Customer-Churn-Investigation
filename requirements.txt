@@ -1,0 +1,8 @@
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+plotly>=5.20
+streamlit>=1.32
+mlxtend>=0.23
+openpyxl>=3.1
+pytest>=8.0
